@@ -9,7 +9,7 @@
   "repositories": [
     {
       "name": "agent-wellknown",
-      "url": "github.com/FlashyLabs/agent-wellknown",
+      "url": "github.com/4-foundation/agent-wellknown",
       "default": true,
       "holds": [
         "spec",
